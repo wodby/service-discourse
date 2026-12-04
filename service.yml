@@ -13,13 +13,13 @@ labels:
 # release and the extended support release (ESR).
 options:
 - version: '2026.10'
-  tag: 2026.10-r27
-  digest: sha256:3e397d5d73d54a7174dcf1cd02cd3bff2d3916b94b4b850367917e783a9ba686
+  tag: 2026.10-r28
+  digest: sha256:f4068e8842a7b296097b0758e1a230f64445930dee4c75ae387f9ee037aca34b
   default: true
   eol: '2026-12-22T00:00:00+00:00'
 - version: '2026.7'
-  tag: 2026.7-r27
-  digest: sha256:d3e4410cf7d4b345d05bfd0b1a24b63acd310cdbdaebdd251dfb89986d88b5a7
+  tag: 2026.7-r28
+  digest: sha256:20ce9f1c75fd33c3d5761dc098e5a1c2191fcccc43eb981281e33cdc3d2c7dda
   eol: '2027-03-30T00:00:00+00:00'
 
 endpoints:
