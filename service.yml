@@ -9,17 +9,16 @@ labels:
 - discourse
 - forum
 
-# The prebuilt wodby/discourse image of each release line: the monthly
-# release and the extended support release (ESR).
+# The prebuilt wodby/discourse image of each release channel: the rolling
+# monthly release and the extended support release (ESR).
 options:
-- version: '2026.10'
-  tag: 2026.10-r33
-  digest: sha256:77884afdef508bf43c79c0e616295c6980c309608c610321eb044d0bd7bb6be0
+- version: release
+  tag: 2026.11-r34
+  digest: sha256:a92c1a4ef9ef79f5e3ea22b8eafb2a7d8c4603deb67eb866369972aaad54fb28
   default: true
-  eol: '2026-12-22T00:00:00+00:00'
 - version: '2026.7'
-  tag: 2026.7-r33
-  digest: sha256:e950900e8783227af70976cd722341f171d528beef90d0b9f76bda474c688738
+  tag: 2026.7-r34
+  digest: sha256:c8d97727d7cfbc0b5d62a2c2751e212deade0c29869ddd370060e7c189b6fd01
   eol: '2027-03-30T00:00:00+00:00'
 
 endpoints:
