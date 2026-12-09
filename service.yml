@@ -16,10 +16,9 @@ options:
   tag: 2026.11-r34
   digest: sha256:a92c1a4ef9ef79f5e3ea22b8eafb2a7d8c4603deb67eb866369972aaad54fb28
   default: true
-- version: '2026.7'
+- version: esr
   tag: 2026.7-r34
   digest: sha256:c8d97727d7cfbc0b5d62a2c2751e212deade0c29869ddd370060e7c189b6fd01
-  eol: '2027-03-30T00:00:00+00:00'
 
 endpoints:
 - name: discourse
