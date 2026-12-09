@@ -4,7 +4,7 @@ What Wodby sets up for a Discourse application on this service. Check it before 
 
 ## How the application is built and run
 
-- The service runs the prebuilt [wodby/discourse](https://github.com/wodby/discourse) image of the selected release channel: `release` (the rolling monthly release) or `2026.7` (the extended support release). Each image holds one Discourse release on the official `discourse/base` web-only image, with its frontend and compressed assets. There is no repository and no build.
+- The service runs the prebuilt [wodby/discourse](https://github.com/wodby/discourse) image of the selected release channel: `release` (the rolling monthly release) or `esr` (the extended support release). Each image holds one Discourse release on the official `discourse/base` web-only image, with its frontend and compressed assets. There is no repository and no build.
 - Plugins bundled with Discourse, such as chat, AI, solved, assign, reactions and voting, are available. Themes and theme components are installed from the administration interface. Other plugins need a custom build and are not supported.
 - One container runs nginx on port 80, Unicorn and Sidekiq. The service is not scalable.
 - On every start the container runs `rake db:migrate` while `MIGRATE_ON_BOOT` is `1`, and `rake themes:update assets:precompile:css maxminddb:refresh` while `PRECOMPILE_ON_BOOT` is `1`. Both are set to `1`.
@@ -38,7 +38,7 @@ Set the two settings above on the service. Other upstream `DISCOURSE_*` settings
 
 - The `data` volume is mounted at `/shared`: uploads (`/shared/uploads`), backups (`/shared/backups`) and Rails logs (`/shared/log/rails`). `public/uploads` and `public/backups` in the application are links to it.
 - The declared backup runs Discourse's own backup (`discourse backup`), one `tar.gz` with the database and the uploads.
-- Discourse is upgraded by a newer image: a new revision advances the monthly `release` option across monthly and patch releases, or brings patch releases to an ESR line. Do not upgrade from the administration interface or install `docker_manager`.
+- Discourse is upgraded by a newer image: a new revision advances `release` across monthly and patch releases, or updates `esr` with patches and new ESR releases. Do not upgrade from the administration interface or install `docker_manager`.
 
 ## Check the result
 

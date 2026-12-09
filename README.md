@@ -7,9 +7,9 @@ The service runs the prebuilt [wodby/discourse](https://github.com/wodby/discour
 ## Versions
 
 - `release`, the rolling monthly Discourse release (default)
-- `2026.7`, the extended support release (ESR)
+- `esr`, the extended support release (ESR)
 
-A new image revision advances the monthly `release` option across monthly and patch releases, or brings patch releases to an ESR line.
+A new image revision advances `release` across monthly and patch releases, or brings patch and ESR transitions to `esr`.
 
 ## Plugins and themes
 
