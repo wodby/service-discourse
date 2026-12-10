@@ -13,12 +13,12 @@ labels:
 # monthly release and the extended support release (ESR).
 options:
 - version: release
-  tag: 2026.11-r35
-  digest: sha256:ea63d0e0a3802adf566489bd5ca7acff5fee4f3794740b2c9f404e8137804859
+  tag: 2026.11-r36
+  digest: sha256:14ba0389cbe36d3d7f507d239810cd49bf1fc82c8d1bb462bd74602c53c50c39
   default: true
 - version: esr
-  tag: 2026.7-r35
-  digest: sha256:a23c0d9ec212c70472965f0037388f23412d3ccbc85843bb9c6b9fa602242d20
+  tag: 2026.7-r36
+  digest: sha256:12da97da4562e5270b314e5024b3b2ebbca5ee17c50dac23c4b65f5dcb3ccf1d
 
 endpoints:
 - name: discourse
